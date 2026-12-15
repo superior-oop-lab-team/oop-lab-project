@@ -48,15 +48,22 @@ Build a clean, professional CV that recruiters actually read.
 
 Work is organized week by week. Each week's folder contains that week's code and its output screenshot.
 
-- `Week 1/` — Landing / Home page (`person1_landing.py`) with output screenshot (`person1_landing.png`)
+- `Week 1/` — Landing / Home page (`Ali hassan ashraf week 1_landing.py`) with output screenshot (`Ali hassan ashraf week 1_landing.png`)
 - Further weeks will be added as the project progresses.
 
 ## How to Run
 
 ```bash
 pip install streamlit
-streamlit run "Week 1/person1_landing.py"
+streamlit run "Week 1/Ali hassan ashraf week 1_landing.py"
 ```
+
+## Project Timeline
+
+This repository is the team's own record of the project — every step is dated in the commit history.
+
+- **8 December 2026** — Team repository created; team and contribution details added.
+- **15 December 2026** — Week 1 completed: PaperCraft landing page (Paper Generator + CV Generator home screen) pushed with its output screenshot.
 
 ## How to Contribute
 
