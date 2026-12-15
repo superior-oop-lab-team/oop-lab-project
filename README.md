@@ -58,13 +58,6 @@ pip install streamlit
 streamlit run "Week 1/person1_landing.py"
 ```
 
-## Project Timeline
-
-This repository is the team's own record of the project — every step is dated in the commit history.
-
-- **8 December 2026** — Team repository created; team and contribution details added.
-- **15 December 2026** — Week 1 completed: PaperCraft landing page (Paper Generator + CV Generator home screen) pushed with its output screenshot.
-
 ## How to Contribute
 
 1. Create a branch for your work.
